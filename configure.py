@@ -12,6 +12,10 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 # ==============================================================================
+
+print("Hello world!")
+
+
 """configure script to get build parameters from user."""
 
 import argparse
